@@ -1,15 +1,18 @@
-2235_Add_Two_Integers
+1.
+(2235_Add_Two_Integers)
 int sum(int num1, int num2) {
  return num1 + num2;   
 }
-2469	Convert the Temperature
+2.
+(2469	Convert the Temperature)
 class Solution {
 public:
     vector<double> convertTemperature(double celsius) {
         return {celsius + 273.15, celsius * 1.80 + 32.00};
     }
 };
-412	Fizz Buzz
+3.
+(412	Fizz Buzz)
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -35,7 +38,8 @@ char** fizzBuzz(int n, int* returnSize) {
     return answer;
 }
 
-1480	Running Sum of 1D Array
+4.
+(1480	Running Sum of 1D Array)
 #include <stdlib.h>
 
 int* runningSum(int* nums, int numsSize, int* returnSize) {
@@ -49,7 +53,8 @@ int* runningSum(int* nums, int numsSize, int* returnSize) {
     
     return result;
 }
-1672	Richest Customer Wealth
+5.
+(1672	Richest Customer Wealth)
 int maximumWealth(int** accounts, int accountsSize, int* accountsColSize) {
     int max_wealth = 0;
     
@@ -65,7 +70,8 @@ int maximumWealth(int** accounts, int accountsSize, int* accountsColSize) {
     
     return max_wealth;
 }
-1365	How Many Numbers Are Smaller Than the Current Number
+6.
+(1365	How Many Numbers Are Smaller Than the Current Number)
 #include <stdlib.h>
 
 int* smallerNumbersThanCurrent(int* nums, int numsSize, int* returnSize) {
@@ -84,7 +90,8 @@ int* smallerNumbersThanCurrent(int* nums, int numsSize, int* returnSize) {
     
     return result;
 }
-1295	Find Numbers with Even Number of Digits
+7.
+(1295	Find Numbers with Even Number of Digits)
 int findNumbers(int* nums, int numsSize) {
     int count = 0;
     
@@ -104,7 +111,8 @@ int findNumbers(int* nums, int numsSize) {
     
     return count;
 }
-1929	Concatenation of Array
+8.
+(1929	Concatenation of Array)
 #include <stdlib.h>
 
 int* getConcatenation(int* nums, int numsSize, int* returnSize) {
@@ -118,7 +126,8 @@ int* getConcatenation(int* nums, int numsSize, int* returnSize) {
     
     return ans;
 }
-1512	Number of Good Pairs
+9.
+(1512	Number of Good Pairs)
 int numIdenticalPairs(int* nums, int numsSize) {
     int count = 0;
     
